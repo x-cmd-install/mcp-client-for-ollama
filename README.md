@@ -45,12 +45,12 @@ Total: **13,076** lines of code across **90** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 1 | 1 | 0 | 2 | 1 |
-| last60d | 2026-10-01 | 0 | 1 | 4 | 0 | 2 | 1 |
-| 90d | 2026-09-01 | 3 | 17 | 5 | 3 | 4 | 17 |
-| last180d | 2026-06-03 | 12 | 69 | 5 | 9 | 4 | 69 |
-| 360d | 2025-12-05 | 23 | 118 | 9 | 19 | 9 | 114 |
-| last720d | 2024-12-10 | 61 | 199 | 9 | 44 | 11 | 236 |
+| 30d | 2026-11-01 | 0 | 1 | 1 | 0 | 2 | 1 |
+| last60d | 2026-10-02 | 0 | 1 | 4 | 0 | 2 | 1 |
+| 90d | 2026-09-02 | 2 | 17 | 5 | 2 | 4 | 17 |
+| last180d | 2026-06-04 | 12 | 69 | 5 | 9 | 4 | 69 |
+| 360d | 2025-12-06 | 23 | 118 | 9 | 19 | 9 | 114 |
+| last720d | 2024-12-11 | 61 | 199 | 9 | 44 | 11 | 236 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for mcp-client-for-ollama lives in the [x-cmd/install](https://
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:51:42Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:39:42Z._
