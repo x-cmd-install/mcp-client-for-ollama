@@ -14,11 +14,11 @@ x install mcp-client-for-ollama
 
 ## Code insight
 
-Total: **13,076** lines of code across **90** files in the top 5 languages.
+Total: **13,097** lines of code across **90** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 11,343 | 960 | 2,402 | 78 |
+| Python | 11,364 | 960 | 2,405 | 78 |
 | Svg | 1,675 | 0 | 0 | 4 |
 | Toml | 58 | 0 | 10 | 2 |
 | Markdown | 0 | 2,698 | 999 | 6 |
@@ -31,26 +31,26 @@ Total: **13,076** lines of code across **90** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.35.1` (2026-09-30)
-- **Last commit**: 2026-11-19
+- **Last commit**: 2026-12-09
 
 ## Popularity
 
-- **Stars**: 843 · **Forks**: 128 · **Open issues**: 55 · **Contributors**: 12
+- **Stars**: 843 · **Forks**: 128 · **Open issues**: 54 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 199 · **Open PRs**: 10 · **Closed issues**: 44 · **Open issues**: 11 · **Commits**: 236
+- **Releases**: 61 · **Merged PRs**: 200 · **Open PRs**: 9 · **Closed issues**: 43 · **Open issues**: 11 · **Commits**: 237
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 1 | 2 | 0 | 2 | 1 |
-| last60d | 2026-10-10 | 0 | 1 | 5 | 0 | 2 | 1 |
-| 90d | 2026-09-10 | 2 | 12 | 6 | 0 | 3 | 7 |
-| last180d | 2026-06-12 | 11 | 67 | 6 | 9 | 4 | 66 |
-| 360d | 2025-12-14 | 22 | 113 | 9 | 19 | 9 | 114 |
-| last720d | 2024-12-19 | 61 | 199 | 10 | 44 | 11 | 236 |
+| 30d | 2026-11-10 | 0 | 2 | 1 | 0 | 2 | 2 |
+| last60d | 2026-10-11 | 0 | 2 | 4 | 0 | 2 | 2 |
+| 90d | 2026-09-11 | 2 | 8 | 5 | 0 | 3 | 8 |
+| last180d | 2026-06-13 | 11 | 68 | 5 | 8 | 4 | 67 |
+| 360d | 2025-12-15 | 22 | 114 | 8 | 18 | 9 | 115 |
+| last720d | 2024-12-20 | 61 | 200 | 9 | 43 | 11 | 237 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for mcp-client-for-ollama lives in the [x-cmd/install](https://
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:46:36Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:07:51Z._
