@@ -35,7 +35,7 @@ Total: **13,097** lines of code across **90** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 848 · **Forks**: 132 · **Open issues**: 54 · **Contributors**: 13
+- **Stars**: 849 · **Forks**: 132 · **Open issues**: 54 · **Contributors**: 13
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **13,097** lines of code across **90** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 2 | 7 | 0 | 1 | 1 |
-| last60d | 2026-10-18 | 0 | 2 | 7 | 0 | 2 | 2 |
-| 90d | 2026-09-18 | 1 | 8 | 11 | 0 | 2 | 8 |
-| last180d | 2026-06-20 | 11 | 66 | 11 | 8 | 4 | 59 |
-| 360d | 2025-12-22 | 22 | 114 | 14 | 18 | 9 | 114 |
-| last720d | 2024-12-27 | 61 | 200 | 15 | 43 | 11 | 237 |
+| 30d | 2026-11-18 | 0 | 2 | 7 | 0 | 1 | 1 |
+| last60d | 2026-10-19 | 0 | 2 | 7 | 0 | 2 | 2 |
+| 90d | 2026-09-19 | 1 | 8 | 11 | 0 | 2 | 8 |
+| last180d | 2026-06-21 | 11 | 66 | 11 | 8 | 4 | 59 |
+| 360d | 2025-12-23 | 22 | 114 | 14 | 18 | 9 | 114 |
+| last720d | 2024-12-28 | 61 | 200 | 15 | 43 | 11 | 237 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for mcp-client-for-ollama lives in the [x-cmd/install](https://
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:07:07Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:33:23Z._
