@@ -39,18 +39,18 @@ Total: **13,097** lines of code across **90** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 200 · **Open PRs**: 17 · **Closed issues**: 43 · **Open issues**: 11 · **Commits**: 237
+- **Releases**: 61 · **Merged PRs**: 200 · **Open PRs**: 18 · **Closed issues**: 43 · **Open issues**: 11 · **Commits**: 237
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 9 | 0 | 0 | 1 |
-| last60d | 2026-10-23 | 0 | 2 | 9 | 0 | 2 | 2 |
-| 90d | 2026-09-23 | 1 | 8 | 13 | 0 | 2 | 8 |
-| last180d | 2026-06-25 | 10 | 57 | 13 | 8 | 4 | 52 |
-| 360d | 2025-12-27 | 22 | 114 | 16 | 18 | 9 | 114 |
-| last720d | 2025-01-01 | 61 | 200 | 17 | 43 | 11 | 237 |
+| 30d | 2026-11-23 | 0 | 0 | 10 | 0 | 0 | 1 |
+| last60d | 2026-10-24 | 0 | 2 | 10 | 0 | 2 | 2 |
+| 90d | 2026-09-24 | 1 | 8 | 14 | 0 | 2 | 8 |
+| last180d | 2026-06-26 | 10 | 53 | 14 | 7 | 4 | 52 |
+| 360d | 2025-12-28 | 22 | 114 | 17 | 18 | 9 | 114 |
+| last720d | 2025-01-02 | 61 | 200 | 18 | 43 | 11 | 237 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for mcp-client-for-ollama lives in the [x-cmd/install](https://
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:23:13Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:15:43Z._
