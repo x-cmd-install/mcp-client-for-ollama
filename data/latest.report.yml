@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.35.1"
   latestRelease: "v0.35.1"
   latestPrerelease: "v0.1.11"
-  collectedAt: 2026-12-25T06:21:09Z
+  collectedAt: 2026-12-26T06:08:10Z
 timeline:
   created: 2025-04-23
   lastCommit: 2026-12-09
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-09-30
   lastPrerelease: 2025-04-24
 popularity:
-  star: 850
+  star: 851
   watcher: 7
   fork: 133
   release: 61
@@ -27,7 +27,7 @@ language:
 totalBytes: 623639
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 0
     mergedPR: 0
     openPR: 14
@@ -35,7 +35,7 @@ recent:
     openIssue: 0
     commit: 1
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 0
     mergedPR: 2
     openPR: 14
@@ -43,7 +43,7 @@ recent:
     openIssue: 2
     commit: 2
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 1
     mergedPR: 8
     openPR: 18
@@ -51,15 +51,15 @@ recent:
     openIssue: 2
     commit: 8
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 10
-    mergedPR: 50
+    mergedPR: 49
     openPR: 18
     closedIssue: 7
     openIssue: 4
     commit: 52
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 22
     mergedPR: 114
     openPR: 21
@@ -67,7 +67,7 @@ recent:
     openIssue: 9
     commit: 114
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 61
     mergedPR: 200
     openPR: 22
@@ -83,7 +83,7 @@ total:
   commit: 237
 ---
 path: /home/runner/.x-repo/github.com/jonigl/mcp-client-for-ollama
-collectedAt: 2026-12-25T06:21:12Z
+collectedAt: 2026-12-26T06:08:14Z
 loc:
   Python:
     code: 11364
